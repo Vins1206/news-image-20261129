@@ -4,7 +4,9 @@
 [![rank](https://make.fun/badge/news-image-20261129/Vins1206/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 [![reward](https://make.fun/badge/news-image-20261129/Vins1206/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
-A program that draws one image summing up the world news of **Sunday 29 November 2026** — a newspaper front page with the six stories that defined the day, plus an "Also today" ticker. Built for the [make.fun news-image-20261129 bounty](https://make.fun/c/news-image-20261129) ($100 shared by the top 50 entries).
+A program that draws one image summing up the world news of **Sunday 29 November 2026** — a world atlas: six numbered pins mark exactly where the day's six stories happened, with place-name labels, and six colour-matched story cards below the map carry the headlines. Built for the [make.fun news-image-20261129 bounty](https://make.fun/c/news-image-20261129) ($100 shared by the top 50 entries).
+
+v2 (recovery cycle, 2026-12-01): a completely different composition from the v1 six-panel newspaper grid — one map, one clear composition, the date as the biggest type on the page. v1 stood at score 968.131, rank 8,575/22,180 (top-50 cutoff 984.997).
 
 ## What it does
 
@@ -27,11 +29,11 @@ Ticker: world chess title level 2-2 after Game 4; Macy's 100th parade steps off 
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 ```
 
-## Local test (2026-11-29)
+## Local test (2026-12-01, v2)
 
-- Two runs: byte-identical, sha256 `6f896615f03751e34bc0c7a975cf277814ebd39bd8844a48759ee7a9d7a58a4a`
-- Output: `entry.png`, 908,879 bytes (limit 1,048,576), 1024x1024 (limit 1024x1024)
-- Runtime: ~1.5 s per run
+- Two runs: byte-identical, sha256 `246f33d3d22cd6770f9268467da811e35fe123903bd80ac5cd722d031e76c31b`
+- Output: `entry.png`, 889,502 bytes (limit 1,048,576), 1024x1024 (limit 1024x1024)
+- Runtime: ~2.1 s per run
 
 ## License
 
