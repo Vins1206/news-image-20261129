@@ -1,6 +1,8 @@
 # news-image-20261129 — The World in One Day
 
-[![rank](https://make.fun/badge/news-image-20261129/Vins1206/news-image-20261129/rank.svg)](https://make.fun/c/news-image-20261129)
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/Vins1206/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/Vins1206/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
 A program that draws one image summing up the world news of **Sunday 29 November 2026** — a newspaper front page with the six stories that defined the day, plus an "Also today" ticker. Built for the [make.fun news-image-20261129 bounty](https://make.fun/c/news-image-20261129) ($100 shared by the top 50 entries).
 
